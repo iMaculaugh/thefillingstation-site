@@ -24,3 +24,87 @@
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
     X-Frame-Options = "SAMEORIGIN"
+
+[[redirects]]
+  from = "/about"
+  to = "/about/index.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/about/"
+  to = "/about/index.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/crews/canton-pa"
+  to = "/crews/canton-pa/index.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/crews/canton-pa/"
+  to = "/crews/canton-pa/index.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/faq"
+  to = "/faq/index.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/faq/"
+  to = "/faq/index.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/lead-a-road-crew"
+  to = "/lead-a-road-crew/index.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/lead-a-road-crew/"
+  to = "/lead-a-road-crew/index.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/church-partners/sunday-99"
+  to = "/church-partners/sunday-99/index.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/church-partners/sunday-99/"
+  to = "/church-partners/sunday-99/index.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/compare/home-church-vs-motorcycle-club"
+  to = "/compare/home-church-vs-motorcycle-club/index.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/compare/home-church-vs-motorcycle-club/"
+  to = "/compare/home-church-vs-motorcycle-club/index.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/give"
+  to = "/give/index.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/give/"
+  to = "/give/index.html"
+  status = 200
+  force = true

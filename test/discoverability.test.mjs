@@ -336,6 +336,11 @@ describe('standalone routes', () => {
       assert.match(visible, /national motorcycle home church network/i, file);
       assert.match(visible, /across the United States/, file);
       assert.match(visible, /not only a single local church in Canton/, file);
+    if (file === 'index.html') {
+      assert.match(visible, /One home base\. Churches in garages, kitchens and driveways\./);
+      assert.match(visible, /Road Crews meet in homes, garages, diners and ride destinations across the country\. Every crew includes brotherhood, an activity, prayer and Scripture\. Pick a state, choose the kind of crew you'd like, and reach out\. Come as you are\./);
+      assert.doesNotMatch(visible, /Where a crew meets/);
+    }
     }
     const org = churchNode(readFileSync(path.join(publicDir, 'about/index.html'), 'utf8'));
     assert.equal(org.address.addressLocality, 'Canton');

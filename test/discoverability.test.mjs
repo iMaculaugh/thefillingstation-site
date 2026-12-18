@@ -106,14 +106,14 @@ describe('homepage metadata', () => {
       1,
     );
     for (const tag of [
-      '<meta property="og:title" content="The Filling Station — Motorcycle Home Church Network (Canton, PA)">',
-      '<meta property="og:description" content="The Filling Station is a motorcycle home church network in Canton, PA. Find a Road Crew, lead one, partner with us, or support the mission.">',
+      '<meta property="og:title" content="The Filling Station — National Motorcycle Home Church Network, based out of Canton, PA">',
+      '<meta property="og:description" content="The Filling Station is a national motorcycle home church network based out of Canton, PA. Riders and Road Crews can join and start crews across the United States.">',
       '<meta property="og:type" content="website">',
       '<meta property="og:url" content="https://thefillingstationchurch.org/">',
       '<meta property="og:image" content="https://thefillingstationchurch.org/og-image.png">',
       '<meta name="twitter:card" content="summary_large_image">',
-      '<meta name="twitter:title" content="The Filling Station — Motorcycle Home Church Network (Canton, PA)">',
-      '<meta name="twitter:description" content="The Filling Station is a motorcycle home church network in Canton, PA. Find a Road Crew, lead one, partner with us, or support the mission.">',
+      '<meta name="twitter:title" content="The Filling Station — National Motorcycle Home Church Network, based out of Canton, PA">',
+      '<meta name="twitter:description" content="The Filling Station is a national motorcycle home church network based out of Canton, PA. Riders and Road Crews can join and start crews across the United States.">',
       '<meta name="twitter:image" content="https://thefillingstationchurch.org/og-image.png">',
       '<link rel="icon" href="/favicon.ico" sizes="any">',
       '<link rel="icon" href="/favicon.svg" type="image/svg+xml">',
@@ -129,16 +129,17 @@ describe('homepage metadata', () => {
     const data = JSON.parse(blocks[0][1]);
     assert.equal(data['@context'], 'https://schema.org');
     assert.deepEqual(data['@type'], ['Church', 'Organization']);
-    assert.equal(data.name, 'The Filling Station — Motorcycle Home Church Network (Canton, PA)');
+    assert.equal(data.name, 'The Filling Station — National Motorcycle Home Church Network, based out of Canton, PA');
     assert.equal(data.url, `${ORIGIN}/`);
-    assert.match(data.description, /church for riders/);
+    assert.match(data.description, /national motorcycle home church network based out of Canton, PA/);
+    assert.match(data.description, /across the United States/);
     assert.match(data.description, /Road Crews/);
     assert.equal(data.address['@type'], 'PostalAddress');
     assert.equal(data.address.addressLocality, 'Canton');
     assert.equal(data.address.addressRegion, 'PA');
     assert.equal(data.address.addressCountry, 'US');
-    assert.equal(data.areaServed.name, 'Canton');
-    assert.equal(data.areaServed.containedInPlace.name, 'Pennsylvania');
+    assert.equal(data.areaServed['@type'], 'Country');
+    assert.equal(data.areaServed.name, 'United States');
     const banned = ['streetAddress', 'postalCode', 'telephone', 'email', 'faxNumber', 'taxID', 'nonprofitStatus', 'vatID'];
     for (const key of banned) assert.equal(Object.hasOwn(data, key), false, key);
     assert.equal(Object.hasOwn(data.address, 'streetAddress'), false);
@@ -201,7 +202,7 @@ describe('crawl files', () => {
   test('llms.txt follows the summary format and stays on confirmed facts', () => {
     const llms = readFileSync(path.join(publicDir, 'llms.txt'), 'utf8');
     assert.match(llms, /^# The Filling Station\n/);
-    assert.match(llms, /\n> The Filling Station — Motorcycle Home Church Network \(Canton, PA\) is a church for riders/);
+    assert.match(llms, /\n> The Filling Station is a national motorcycle home church network based out of Canton, PA/);
     assert.match(llms, /^## /m);
     assert.match(llms, /- \[The Filling Station\]\(https:\/\/thefillingstationchurch\.org\/\):/);
     assert.match(llms, /- \[Road Crew Leader Field Guide\]\(https:\/\/thefillingstationchurch\.org\/road-crew-field-guide\.pdf\):/);
@@ -248,7 +249,7 @@ describe('crawl files', () => {
   });
 });
 
-const BRAND = 'The Filling Station — Motorcycle Home Church Network (Canton, PA)';
+const BRAND = 'The Filling Station — National Motorcycle Home Church Network, based out of Canton, PA';
 const ROUTES = [
   ['about/index.html', `${ORIGIN}/about/`, 'About'],
   ['crews/canton-pa/index.html', `${ORIGIN}/crews/canton-pa/`, 'Find a Crew'],
@@ -321,8 +322,24 @@ describe('standalone routes', () => {
     assert.equal(crew.name, 'Canton Road Crew');
     assert.equal(crew.address.addressLocality, 'Canton');
     assert.equal(crew.address.addressRegion, 'PA');
+    assert.equal(crew.areaServed.name, 'Canton');
     assert.equal(Object.hasOwn(crew.address, 'streetAddress'), false);
+    assert.match(visible, /home-base crew/);
+    assert.match(visible, /across the United States/);
     assert.match(page, /href="\/lead-a-road-crew\/"/);
+  });
+
+  test('about and the homepage say the network is national and based out of Canton', () => {
+    for (const file of ['index.html', 'about/index.html']) {
+      const visible = textOf(readFileSync(path.join(publicDir, file), 'utf8'));
+      assert.match(visible, /based out of Canton, PA/i, file);
+      assert.match(visible, /national motorcycle home church network/i, file);
+      assert.match(visible, /across the United States/, file);
+      assert.match(visible, /not only a single local church in Canton/, file);
+    }
+    const org = churchNode(readFileSync(path.join(publicDir, 'about/index.html'), 'utf8'));
+    assert.equal(org.address.addressLocality, 'Canton');
+    assert.equal(org.areaServed.name, 'United States');
   });
 
   test('about page leaves leadership and beliefs for Brent', () => {

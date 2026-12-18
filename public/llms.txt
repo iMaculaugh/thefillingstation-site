@@ -1,12 +1,12 @@
 # The Filling Station
 
-> The Filling Station — Motorcycle Home Church Network (Canton, PA) is a church for riders and anyone who rides with them.
+> The Filling Station is a national motorcycle home church network based out of Canton, PA. Riders and Road Crews can join and start crews across the United States.
 
-This site is https://thefillingstationchurch.org/. It is a motorcycle home church network in Canton, Pennsylvania, United States. It is not affiliated with The Filling Station UK network at thefillingstation.org, or with other organizations sharing the name, including Fillin Station churches in Texas and restaurants that use a similar name.
+This site is https://thefillingstationchurch.org/. The Filling Station is based out of Canton, Pennsylvania, and is a national network, not only a single local church in Canton. It is not affiliated with The Filling Station UK network at thefillingstation.org, or with other organizations sharing the name, including Fillin Station churches in Texas and restaurants that use a similar name.
 
-The Filling Station gathers through bike nights, group rides, and outreach events, and grows through home churches led by trained Road Crews. Crews meet in homes, garages, diners, and ride destinations. The site says it is a bridge to the local church, not a replacement.
+The Filling Station gathers through bike nights, group rides, and outreach events, and grows through home churches led by trained Road Crews. Crews meet in homes, garages, diners, and ride destinations. People can join the network and start crews nationally across the United States. The site says it is a bridge to the local church, not a replacement.
 
-The only listed crew is the Canton Road Crew, a Ride Crew in Canton, PA. It meets the third Saturday of every month at 10:00 AM and is open to new riders. The meeting address is given as "Contact for info." Reach the crew leader for the gathering. No street address, phone number, or email address is published.
+The home-base crew listed today is the Canton Road Crew, a Ride Crew in Canton, PA. It meets the third Saturday of every month at 10:00 AM and is open to new riders. The meeting address is given as "Contact for info." Reach the crew leader for the gathering. No street address, phone number, or email address is published.
 
 Riders use the Canton Road Crew page. Riders who want to lead use the leader form, which is also how the site offers the Road Crew Leader Field Guide. Churches use the church partner form to talk about a Sunday 99 event, a gift, or hosting a Road Crew. Donors give a one-time or monthly gift through Stripe. A check can be made out to The Filling Station. The site says the mailing address is coming soon, and that nonprofit status and tax-deductibility details are still to be added.
 
@@ -16,7 +16,7 @@ Leadership names and a statement of beliefs are not published yet.
 
 ## Pages
 
-- [The Filling Station](https://thefillingstationchurch.org/): Home church network for riders in Canton, PA
+- [The Filling Station](https://thefillingstationchurch.org/): National motorcycle home church network based out of Canton, PA
 - [About](https://thefillingstationchurch.org/about/): Mission, the bridge to the local church, and name disambiguation. Leadership names and beliefs are placeholders.
 - [Canton Road Crew](https://thefillingstationchurch.org/crews/canton-pa/): Ride Crew in Canton, PA, third Saturday of every month at 10:00 AM
 - [FAQ](https://thefillingstationchurch.org/faq/): Answers drawn from the site and the Road Crew Leader Field Guide

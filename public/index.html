@@ -3,239 +3,73 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>The Filling Station</title>
-<meta name="description" content="The Filling Station is a motorcycle home church network. Find a Road Crew near you, lead one, partner with us, or support the mission.">
+<title>The Filling Station — Motorcycle Home Church Network (Canton, PA)</title>
+<meta name="description" content="The Filling Station is a motorcycle home church network in Canton, PA. Find a Road Crew, lead one, partner with us, or support the mission.">
+<link rel="canonical" href="https://thefillingstationchurch.org/">
+<meta property="og:title" content="The Filling Station — Motorcycle Home Church Network (Canton, PA)">
+<meta property="og:description" content="The Filling Station is a motorcycle home church network in Canton, PA. Find a Road Crew, lead one, partner with us, or support the mission.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://thefillingstationchurch.org/">
+<meta property="og:image" content="https://thefillingstationchurch.org/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Filling Station, a home church network in Canton, PA">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Filling Station — Motorcycle Home Church Network (Canton, PA)">
+<meta name="twitter:description" content="The Filling Station is a motorcycle home church network in Canton, PA. Find a Road Crew, lead one, partner with us, or support the mission.">
+<meta name="twitter:image" content="https://thefillingstationchurch.org/og-image.png">
+<meta name="twitter:image:alt" content="The Filling Station, a home church network in Canton, PA">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": ["Church", "Organization"],
+  "name": "The Filling Station — Motorcycle Home Church Network (Canton, PA)",
+  "url": "https://thefillingstationchurch.org/",
+  "description": "The Filling Station is a church for riders and anyone who rides with them. It gathers through bike nights, group rides and outreach events, and grows through home churches led by trained Road Crews.",
+  "logo": "https://thefillingstationchurch.org/apple-touch-icon.png",
+  "image": "https://thefillingstationchurch.org/og-image.png",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Canton",
+    "addressRegion": "PA",
+    "addressCountry": "US"
+  },
+  "areaServed": {
+    "@type": "City",
+    "name": "Canton",
+    "containedInPlace": {
+      "@type": "State",
+      "name": "Pennsylvania",
+      "containedInPlace": {
+        "@type": "Country",
+        "name": "United States"
+      }
+    }
+  }
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Yellowtail&family=Archivo:wght@400;500;600;700&family=Archivo+Narrow:wght@500;600;700&display=swap">
-<style>
-/* Layout: a roadside station — enamel sign hero, pump-style panels, one view per "bay" (home, crews, lead, give) */
-:root{
-  --paper:#f4efe4; --paper-2:#ebe3d2; --ink:#1d2a31; --ink-soft:#4a5960;
-  --red:#b8322a; --red-ink:#ffffff; --teal:#2a7f7a; --yellow:#e9b72f; --line:#cfc4ad; --card:#fbf8f1;
-  --f-display:"Alfa Slab One", "Rockwell", Georgia, serif;
-  --f-script:"Yellowtail", "Brush Script MT", cursive;
-  --f-body:"Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --f-label:"Archivo Narrow", "Arial Narrow", system-ui, sans-serif;
-}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
-  --paper:#141d22; --paper-2:#1b272d; --ink:#efe8d9; --ink-soft:#a9b4b6;
-  --red:#d9473d; --red-ink:#ffffff; --teal:#4fb3ac; --yellow:#f0c445; --line:#2f3d44; --card:#1a252b; color-scheme:dark}}
-:root[data-theme="dark"]{
-  --paper:#141d22; --paper-2:#1b272d; --ink:#efe8d9; --ink-soft:#a9b4b6;
-  --red:#d9473d; --red-ink:#ffffff; --teal:#4fb3ac; --yellow:#f0c445; --line:#2f3d44; --card:#1a252b; color-scheme:dark}
-
-*{box-sizing:border-box}
-body{background:var(--paper);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.6}
-a{color:var(--teal)}
-:focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
-.wrap{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-h1,h2,h3{font-family:var(--f-display);font-weight:400;line-height:1.1;text-wrap:balance;margin:0}
-h2{font-size:clamp(1.7rem,4vw,2.4rem)}
-h3{font-size:1.25rem}
-p{margin:0}
-.label{font-family:var(--f-label);text-transform:uppercase;letter-spacing:.12em;font-weight:700;font-size:.8rem;color:var(--red)}
-.prose{max-width:62ch;display:grid;gap:14px;color:var(--ink-soft)}
-.stack{display:grid;gap:18px}
-section.band{padding-block:56px}
-.band.alt{background:var(--paper-2)}
-
-/* Draft ribbon + header */
-.draft{background:var(--yellow);color:#1d2a31;font-family:var(--f-label);font-weight:600;font-size:.85rem;text-align:center;padding-block:6px}
-header.top{background:var(--ink);color:var(--paper);position:sticky;top:env(safe-area-inset-top,0px);z-index:20;border-bottom:4px solid var(--red)}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--ink)}
-.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-block:10px}
-.brand{display:flex;align-items:baseline;gap:8px;color:var(--paper);text-decoration:none}
-.brand .the{font-family:var(--f-script);font-size:1.3rem;color:var(--yellow)}
-.brand .name{font-family:var(--f-display);font-size:1.25rem;letter-spacing:.02em}
-nav.main{display:flex;gap:4px;flex-wrap:wrap}
-nav.main a{font-family:var(--f-label);font-weight:600;text-transform:uppercase;letter-spacing:.08em;font-size:.85rem;color:var(--paper);text-decoration:none;padding:6px 10px;border-radius:3px}
-nav.main a[aria-current="page"]{background:var(--red);color:var(--red-ink)}
-nav.main a.give-link{border:2px solid var(--yellow);color:var(--yellow)}
-nav.main a.give-link[aria-current="page"]{background:var(--yellow);color:#1d2a31}
-
-/* Buttons */
-.btn{display:inline-block;font-family:var(--f-label);font-weight:700;text-transform:uppercase;letter-spacing:.1em;font-size:.95rem;padding:13px 22px;border-radius:4px;text-decoration:none;border:2px solid transparent;cursor:pointer}
-.btn.red{background:var(--red);color:var(--red-ink)}
-.btn.ghost{border-color:currentColor;color:var(--ink);background:transparent}
-.btn.yellow{background:var(--yellow);color:#1d2a31}
-.btns{display:flex;gap:12px;flex-wrap:wrap}
-
-/* Hero: enamel sign */
-.hero{padding-block:48px 56px;background:
-  repeating-linear-gradient(90deg,transparent 0 46px,color-mix(in srgb,var(--line) 45%,transparent) 46px 48px),var(--paper)}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:40px;align-items:center}
-.hero h1{font-size:clamp(2.4rem,6.5vw,4.4rem)}
-.hero h1 .script{display:block;font-family:var(--f-script);color:var(--red);font-size:.75em;margin-bottom:4px}
-.hero .lede{font-size:1.15rem;color:var(--ink-soft);max-width:48ch}
-.sign{max-width:420px;justify-self:center;width:100%}
-.sign svg{width:100%;height:auto;display:block}
-
-/* Structure diagram */
-.flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:28px;border:2px solid var(--ink);border-radius:6px;overflow:hidden}
-.flow > div{padding:22px;background:var(--card);display:grid;gap:8px;align-content:start;min-width:0}
-.flow > div + div{border-left:2px dashed var(--line)}
-.flow .tag{font-family:var(--f-label);font-weight:700;color:var(--teal);text-transform:uppercase;letter-spacing:.1em;font-size:.78rem}
-.flow p{color:var(--ink-soft);font-size:.95rem}
-
-/* Journey */
-.journey{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;counter-reset:mile}
-.journey li{counter-increment:mile;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:16px;display:grid;gap:6px;align-content:start}
-.journey li::before{content:"MILE " counter(mile);font-family:var(--f-label);font-weight:700;letter-spacing:.12em;font-size:.75rem;color:var(--red)}
-.journey b{font-family:var(--f-display);font-weight:400;font-size:1.05rem}
-.journey span{color:var(--ink-soft);font-size:.92rem;line-height:1.45}
-
-/* Give CTA panel (pump) */
-.pump,.giver{--paper:#efe8d9;--yellow:#f0c445;--red:#c8392f}
-.pump{background:#1d2a31;color:var(--paper);border-radius:10px;border-top:10px solid var(--red);padding:32px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}
-.pump h2{color:var(--paper)}
-.pump .label{color:var(--yellow)}
-.pump p{color:color-mix(in srgb,var(--paper) 78%,transparent)}
-.alloc{display:grid;gap:12px;align-content:start}
-.alloc-row{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;align-items:baseline;padding-bottom:12px;border-bottom:1px dashed color-mix(in srgb,var(--paper) 25%,transparent)}
-.alloc-row .pct{font-family:var(--f-display);font-size:1.6rem;color:var(--yellow);font-variant-numeric:tabular-nums;min-width:3.2ch;grid-row:span 2}
-.alloc-row b{font-weight:600}
-.alloc-row small{color:color-mix(in srgb,var(--paper) 70%,transparent);font-size:.88rem;line-height:1.4}
-.note{font-size:.82rem;font-style:italic}
-
-/* Three doors */
-.doors{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:24px}
-.door{background:var(--card);border:2px solid var(--ink);border-radius:6px;padding:22px;display:grid;gap:10px;align-content:start}
-.door p{color:var(--ink-soft)}
-
-/* Forms */
-form.intake{display:grid;gap:18px;background:var(--card);border:2px solid var(--ink);border-radius:8px;padding:26px}
-.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-.field{display:grid;gap:6px;min-width:0}
-.field label,.field legend{font-family:var(--f-label);font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:.8rem}
-input[type=text],input[type=email],input[type=tel],select,textarea{font:inherit;color:var(--ink);background:var(--paper);border:1.5px solid var(--line);border-radius:4px;padding:10px 12px;width:100%}
-textarea{min-height:110px;resize:vertical}
-fieldset{border:0;padding:0;margin:0;display:grid;gap:8px}
-.choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
-.choice{display:flex;gap:8px;align-items:flex-start;font-size:.95rem;line-height:1.35;padding:10px;border:1.5px solid var(--line);border-radius:4px;background:var(--paper);cursor:pointer}
-.choice input{margin-top:3px;accent-color:var(--red)}
-.err{color:var(--red);font-size:.88rem;font-weight:600}
-.success{background:var(--card);border:2px solid var(--teal);border-radius:8px;padding:26px;display:grid;gap:12px}
-.steps{list-style:none;padding:0;margin:0;display:grid;gap:10px;counter-reset:s}
-.steps li{counter-increment:s;display:grid;grid-template-columns:2.2rem minmax(0,1fr);gap:10px;align-items:start}
-.steps li::before{content:counter(s);font-family:var(--f-display);background:var(--red);color:var(--red-ink);width:2rem;height:2rem;border-radius:50%;display:grid;place-items:center}
-.steps li span{color:var(--ink-soft)}
-.two{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:36px;align-items:start}
-.checklist{list-style:none;padding:0;margin:0;display:grid;gap:8px}
-.checklist li{padding-left:26px;position:relative;color:var(--ink-soft)}
-.checklist li::before{content:"";position:absolute;left:0;top:.45em;width:12px;height:12px;background:var(--teal);border-radius:2px}
-
-/* Crew finder */
-.finder{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto;gap:12px;align-items:end;background:var(--card);border:2px solid var(--ink);border-radius:8px;padding:18px}
-.crews{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:18px}
-.crew{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:18px;display:grid;gap:8px;align-content:start}
-.crew .chip{justify-self:start;font-family:var(--f-label);font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:.72rem;padding:3px 8px;border-radius:3px;background:var(--teal);color:#fff}
-.crew dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 12px;font-size:.92rem}
-.crew dt{font-family:var(--f-label);font-weight:600;color:var(--ink-soft);text-transform:uppercase;letter-spacing:.06em;font-size:.78rem;padding-top:2px}
-.crew dd{margin:0}
-.crew .open{font-size:.85rem;color:var(--teal);font-weight:600}
-.crew .full{font-size:.85rem;color:var(--ink-soft);font-weight:600}
-.count{font-family:var(--f-label);color:var(--ink-soft);margin-top:14px}
-.empty{padding:24px;border:2px dashed var(--line);border-radius:6px;text-align:center;color:var(--ink-soft);margin-top:18px}
-.back{font-family:var(--f-label);font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:.82rem;text-decoration:none}
-.types{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:24px}
-.type{background:var(--card);border:2px solid var(--ink);border-radius:6px;padding:20px;display:grid;gap:10px;align-content:start;grid-template-rows:auto auto auto 1fr auto}
-.type .chip{justify-self:start;font-family:var(--f-label);font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:.72rem;padding:3px 8px;border-radius:3px;background:var(--teal);color:#fff}
-.type p{color:var(--ink-soft);font-size:.95rem;line-height:1.5}
-.type dl{margin:0;display:grid;gap:8px;font-size:.92rem}
-.type dt{font-family:var(--f-label);font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:.75rem;color:var(--red)}
-.type dd{margin:0;color:var(--ink-soft);line-height:1.45}
-.type .care{font-size:.85rem;font-style:italic}
-.type button{justify-self:start;font-family:var(--f-label);font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:.82rem;background:transparent;color:var(--teal);border:0;border-bottom:2px solid currentColor;padding:2px 0;cursor:pointer}
-
-/* Give page */
-.giver{background:#1d2a31;color:var(--paper);border-radius:10px;padding:26px;display:grid;gap:18px;border-top:10px solid var(--red);position:relative}
-.readout{background:#0c1215;border:3px solid #3a474d;border-radius:6px;padding:12px 16px;display:flex;justify-content:space-between;align-items:baseline;font-variant-numeric:tabular-nums}
-.readout .lbl{font-family:var(--f-label);font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:#9fb0b4}
-.readout .amt{font-family:var(--f-display);font-size:2.2rem;color:#f0c445;letter-spacing:.04em}
-.amts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
-.amts button,.freq button{font-family:var(--f-label);font-weight:700;font-size:1rem;padding:12px 6px;border-radius:4px;border:2px solid #6b7c82;background:transparent;color:#efe8d9;cursor:pointer}
-.amts button[aria-pressed="true"],.freq button[aria-pressed="true"]{background:#f0c445;color:#1d2a31;border-color:#f0c445}
-.amts button:disabled,.freq button:disabled,.giver input:disabled,.giver .consent input:disabled{opacity:.7;cursor:not-allowed}
-.freq{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.giver fieldset{min-inline-size:0}
-.giver legend{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-.giver input[type=text]{background:#0c1215;color:#efe8d9;border-color:#6b7c82}
-.giver .label{color:#f0c445}
-.giver .msg{font-size:.9rem;color:#c9d3d5}
-.giver .hint{font-size:.82rem;color:#9fb0b4}
-.giver .g-err{font-size:.92rem;color:#ffd0c8;background:#3a1d1a;border-left:4px solid #e0574b;padding:8px 12px;border-radius:4px}
-.giver .g-err:not(.has-msg){position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-.giver .g-result{scroll-margin-top:200px;font-size:.95rem;color:#1d2a31;background:#efe8d9;border-left:6px solid #f0c445;padding:12px 14px;border-radius:4px}
-.giver .g-result.cancel{border-left-color:#9fb0b4}
-.giver .g-result strong{display:block;font-family:var(--f-label);text-transform:uppercase;letter-spacing:.08em;font-size:.8rem;margin-bottom:2px}
-.giver .consent{display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:start;font-size:.9rem;color:#efe8d9;line-height:1.45;cursor:pointer}
-.giver .consent input{width:22px;height:22px;margin:1px 0 0;accent-color:#f0c445;flex:none}
-.giver #g-go[disabled]{opacity:.7;cursor:progress}
-.impact{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px}
-.impact div{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:18px;display:grid;gap:6px}
-.impact .amt2{font-family:var(--f-display);font-size:1.5rem;color:var(--red)}
-.impact p{color:var(--ink-soft);font-size:.92rem}
-
-footer{background:var(--ink);color:var(--paper);padding-block:36px;border-top:4px solid var(--red)}
-footer .wrap{display:grid;gap:10px}
-footer p{color:color-mix(in srgb,var(--paper) 72%,transparent);font-size:.9rem}
-footer .tagline{font-family:var(--f-script);color:var(--yellow);font-size:1.6rem}
-
-@media (max-width:820px){
-  .hero .wrap,.pump,.two{grid-template-columns:1fr}
-  .sign{max-width:240px;order:-1}
-  .flow{grid-template-columns:1fr}
-  .flow > div + div{border-left:0;border-top:2px dashed var(--line)}
-  .journey{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .doors,.impact{grid-template-columns:1fr}
-  .types{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .crews{grid-template-columns:1fr}
-  .finder{grid-template-columns:1fr 1fr}
-  .finder .btn{grid-column:1/-1}
-}
-@media (max-width:520px){
-  .row,.choices,.types{grid-template-columns:1fr}
-  .journey{grid-template-columns:1fr}
-  .pump{padding:22px}
-  .finder{grid-template-columns:1fr}
-}
-/* Home: parallax layers (decoration moves slower than the page) */
-.view > section:first-child,.view .band.alt{position:relative;overflow:hidden;isolation:isolate}
-.view > section:first-child::before,.view .band.alt::before{content:"";position:absolute;inset:-240px 0;z-index:-1;pointer-events:none;transform:translate3d(0,var(--py,0px),0)}
-.view > section:first-child:not(.alt)::before{background:
-  repeating-linear-gradient(180deg,color-mix(in srgb,var(--yellow) 55%,transparent) 0 46px,transparent 46px 104px) 6% 0/8px 100% no-repeat,
-  repeating-linear-gradient(180deg,color-mix(in srgb,var(--yellow) 55%,transparent) 0 46px,transparent 46px 104px) calc(6% + 18px) 0/8px 100% no-repeat;opacity:.55}
-.view .band.alt::before{background:repeating-linear-gradient(135deg,color-mix(in srgb,var(--line) 55%,transparent) 0 2px,transparent 2px 26px);opacity:.6}
-#v-home .sign{transform:translate3d(0,var(--sy,0px),0)}
-
-@media (prefers-reduced-motion:no-preference){
-  .view{animation:pull-in .35s ease-out}
-  @keyframes pull-in{from{transform:translateY(6px)}to{transform:none}}
-  #v-home .hero .script{animation:slide-sign .9s cubic-bezier(.2,.7,.2,1) both}
-  #v-home .hero .lede{animation:rise .9s .15s cubic-bezier(.2,.7,.2,1) both}
-  @keyframes slide-sign{from{transform:translateX(-18px);opacity:.35}to{transform:none;opacity:1}}
-  @keyframes rise{from{transform:translateY(10px);opacity:.4}to{transform:none;opacity:1}}
-  .reveal{transition:opacity .7s ease,transform .75s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
-  .reveal.pre{opacity:.2;transform:translateY(24px)}
-  .reveal.pre.slide{transform:translateX(-28px)}
-}
-body{margin:0}
-img{max-width:100%}
-[hidden]{display:none!important}
-</style>
+<link rel="stylesheet" href="/site.css">
 </head>
 <body>
 
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#home"><span class="the">The</span><span class="name">FILLING STATION</span></a>
+    <a class="brand" href="/"><span class="the">The</span><span class="name">FILLING STATION</span></a>
     <nav class="main" aria-label="Main">
-      <a href="#home" data-view="home">Home</a>
-      <a href="#crews" data-view="crews">Find a Crew</a>
-      <a href="#lead" data-view="lead">Lead a Crew</a>
-      <a href="#partner" data-view="partner">Church Partners</a>
-      <a href="#give" data-view="give" class="give-link">Give</a>
+      <a href="/" aria-current="page">Home</a>
+      <a href="/about/">About</a>
+      <a href="/crews/canton-pa/">Find a Crew</a>
+      <a href="/lead-a-road-crew/">Lead a Crew</a>
+      <a href="/church-partners/sunday-99/">Church Partners</a>
+      <a href="/faq/">FAQ</a>
+      <a href="/compare/home-church-vs-motorcycle-club/">Compare</a>
+      <a href="/give/" class="give-link">Give</a>
     </nav>
   </div>
 </header>
@@ -249,8 +83,8 @@ img{max-width:100%}
         <h1><span class="script">Pull in. Fill up.</span>Come as you are.</h1>
         <p class="lede">The Filling Station is a church for riders and anyone who rides with them. Maybe you came for the bikes, the food, or the ride. We hope you stay for Jesus and the people who will ride beside you.</p>
         <div class="btns">
-          <a class="btn red" href="#crews">Find a Road Crew</a>
-          <a class="btn ghost" href="#give">Support the mission</a>
+          <a class="btn red" href="/crews/canton-pa/">Find a Road Crew</a>
+          <a class="btn ghost" href="/give/">Support the mission</a>
         </div>
       </div>
       <div class="sign" aria-hidden="true">
@@ -274,6 +108,20 @@ img{max-width:100%}
         <div><span class="tag">Home base</span><h3>The Filling Station</h3><p>The main body of the church. Vision, teaching, training, events, baptism and support for every crew.</p></div>
         <div><span class="tag">Leaders</span><h3>Road Crews</h3><p>Vetted, trained leaders who follow Jesus, ride safely, and care for people well. They connect, protect and help riders grow.</p></div>
         <div><span class="tag">Where life happens</span><h3>Home churches</h3><p>Small gatherings around a ride, a garage night or a meal, with Scripture and prayer every time.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="where-we-meet">
+    <div class="wrap">
+      <div class="prose">
+        <p class="label">Where a crew meets</p>
+        <h2 style="color:var(--ink)">The Canton Road Crew meets in Canton, PA.</h2>
+        <p>The Canton Road Crew is a Ride Crew in Canton, PA. It meets the third Saturday of every month at 10:00 AM. The crew is open to new riders. The meeting address is listed as contact for info, so reach the crew leader for the gathering.</p>
+        <p>To reach The Filling Station, use the forms on this site. <a href="/lead-a-road-crew/">Apply to lead a Road Crew</a> to host a crew and get the Road Crew Leader Field Guide. <a href="/church-partners/sunday-99/">Start a church partnership conversation</a> if you are a church. Anyone can <a href="/give/">support the mission</a> on the giving page. The crew list on this page is also at <a href="#crews">Find a Crew</a>.</p>
+      </div>
+      <div class="crews" style="grid-template-columns:minmax(0,28rem)">
+        <article class="crew"><span class="chip">Ride Crew</span><h3>Canton Road Crew</h3><dl><dt>Where</dt><dd>Canton, PA</dd><dt>When</dt><dd>Third Saturday of every month, 10:00 AM</dd><dt>Address</dt><dd>Contact for info</dd></dl><span class="open">Open to new riders · Contact leader</span></article>
       </div>
     </div>
   </section>
@@ -306,9 +154,9 @@ img{max-width:100%}
           <p class="label">Fuel the mission</p>
           <h2>Every gift puts another rider within reach of Jesus.</h2>
           <p>Most of the people we want to reach will never walk into a church building on their own. Your support puts coffee in a stranger's hand at a bike night, training materials in a new leader's saddlebag, and help in the hands of a rider who just lost his job.</p>
-          <div class="btns"><a class="btn yellow" href="#give">Give now</a></div>
+          <div class="btns"><a class="btn yellow" href="/give/">Give now</a></div>
         </div>
-        <div class="alloc" data-alloc></div>
+        <div class="alloc" data-alloc><div class="alloc-row"><span class="pct">35%</span><b>Outreach and first encounters</b><small>Bike nights, rallies, welcome teams, coffee, food and follow-up so first-time riders feel seen and come back.</small></div><div class="alloc-row"><span class="pct">25%</span><b>Road Crew training and launch</b><small>Field Guides, discussion guides, leader training and background checks for new home church leaders.</small></div><div class="alloc-row"><span class="pct">20%</span><b>Home base</b><small>A permanent Filling Station home for gatherings, baptisms, training and events.</small></div><div class="alloc-row"><span class="pct">15%</span><b>Rider care and benevolence</b><small>Practical help for injured or out-of-work riders, hospital visits, meals and recovery referrals.</small></div><div class="alloc-row"><span class="pct">5%</span><b>Admin and accountability</b><small>The basics that keep giving safe, legal and transparent.</small></div></div>
       </div>
     </div>
   </section>
@@ -318,9 +166,9 @@ img{max-width:100%}
       <p class="label">Your next step</p>
       <h2>Pick a lane.</h2>
       <div class="doors">
-        <div class="door"><h3>Join a Road Crew</h3><p>Find a home church near you. You don't have to have everything figured out to belong.</p><a class="btn red" href="#crews">Find a crew</a></div>
-        <div class="door"><h3>Lead a Road Crew</h3><p>Already riding with people? Make it intentional. We'll train you and walk with you.</p><a class="btn ghost" href="#lead">Apply to lead</a></div>
-        <div class="door"><h3>Give</h3><p>Help us reach riders who would never come to us. See exactly where it goes.</p><a class="btn ghost" href="#give">Support the mission</a></div>
+        <div class="door"><h3>Join a Road Crew</h3><p>Find a home church near you. You don't have to have everything figured out to belong.</p><a class="btn red" href="/crews/canton-pa/">Find a crew</a></div>
+        <div class="door"><h3>Lead a Road Crew</h3><p>Already riding with people? Make it intentional. We'll train you and walk with you.</p><a class="btn ghost" href="/lead-a-road-crew/">Apply to lead</a></div>
+        <div class="door"><h3>Give</h3><p>Help us reach riders who would never come to us. See exactly where it goes.</p><a class="btn ghost" href="/give/">Support the mission</a></div>
       </div>
     </div>
   </section>
@@ -346,8 +194,9 @@ img{max-width:100%}
             <option>Outreach Crew</option><option>Freedom Crew</option><option>Family Ride Crew</option></select></div>
         <button class="btn ghost" type="button" id="f-reset">Clear</button>
       </form>
-      <p class="count" id="crew-count"></p>
-      <div class="crews" id="crew-list"></div>
+      <p class="count" id="crew-count">1 crew found</p>
+      <!-- Static copy of the CREWS entry so the listing is in the HTML before JavaScript runs. renderCrews() replaces this node with the same card. -->
+      <div class="crews" id="crew-list"><article class="crew"><span class="chip">Ride Crew</span><h3>Canton Road Crew</h3><dl><dt>Where</dt><dd>Canton, PA</dd><dt>When</dt><dd>Third Saturday of every month, 10:00 AM</dd><dt>Address</dt><dd>Contact for info</dd></dl><span class="open">Open to new riders · Contact leader</span></article></div>
       <div class="empty" id="crew-empty" hidden>No crews here yet. That might mean you're the one to start it. <a href="#lead">Apply to lead a Road Crew</a>.</div>
     </div>
   </section>
@@ -461,6 +310,19 @@ img{max-width:100%}
           <div class="field"><label for="i-why">Who are you hoping to reach, and why?</label><textarea id="i-why" name="i-why" required></textarea></div>
           <div class="field"><label for="i-exp">Any leadership or ministry experience?</label><textarea id="i-exp" name="i-exp" placeholder="Small groups, ride captain, coaching, recovery ministry… or none yet. That's okay."></textarea></div>
           <label class="choice"><input type="checkbox" id="i-agree" name="i-agree" required> I follow Jesus, I'm connected to a local church (or willing to be), and I'm willing to complete a background check if needed.</label>
+          <div class="field"><label for="i-hear">How did you hear about us?</label>
+            <select id="i-hear" name="hear_about">
+              <option value="">Optional</option>
+              <option>Google Search</option>
+              <option>ChatGPT / AI assistant</option>
+              <option>Another rider</option>
+              <option>A local church</option>
+              <option>A bike night or event</option>
+              <option>YouTube</option>
+              <option>Reddit</option>
+              <option>Other</option>
+            </select>
+          </div>
           <p class="err" id="i-err" hidden></p>
           <button class="btn red" type="submit">Send me the Field Guide</button>
         </form>
@@ -468,7 +330,7 @@ img{max-width:100%}
           <p class="label" style="color:var(--teal)">Application received</p>
           <h3 id="ok-title">Thanks for raising your hand.</h3>
           <p style="color:var(--ink-soft)">Your Road Crew Leader Field Guide is ready below. Read it before we talk. Someone from Filling Station leadership will reach out to <b id="ok-email"></b> within a week to set up a conversation.</p>
-          <div class="btns"><a class="btn red" href="road-crew-field-guide.pdf" target="_blank" rel="noopener">Download the Field Guide (PDF)</a></div>
+          <div class="btns"><a class="btn red" href="/road-crew-field-guide.pdf" target="_blank" rel="noopener">Download the Field Guide (PDF)</a></div>
           <button class="btn ghost" type="button" id="ok-reset">Submit another</button>
         </div>
       </div>
@@ -488,7 +350,7 @@ img{max-width:100%}
           <p>Here's where it goes.</p>
         </div>
         <div class="pump" style="grid-template-columns:1fr;padding:24px">
-          <div class="alloc" data-alloc></div>
+          <div class="alloc" data-alloc><div class="alloc-row"><span class="pct">35%</span><b>Outreach and first encounters</b><small>Bike nights, rallies, welcome teams, coffee, food and follow-up so first-time riders feel seen and come back.</small></div><div class="alloc-row"><span class="pct">25%</span><b>Road Crew training and launch</b><small>Field Guides, discussion guides, leader training and background checks for new home church leaders.</small></div><div class="alloc-row"><span class="pct">20%</span><b>Home base</b><small>A permanent Filling Station home for gatherings, baptisms, training and events.</small></div><div class="alloc-row"><span class="pct">15%</span><b>Rider care and benevolence</b><small>Practical help for injured or out-of-work riders, hospital visits, meals and recovery referrals.</small></div><div class="alloc-row"><span class="pct">5%</span><b>Admin and accountability</b><small>The basics that keep giving safe, legal and transparent.</small></div></div>
         </div>
       </div>
 
@@ -540,7 +402,7 @@ img{max-width:100%}
       <h2 style="color:var(--ink)">Open books, plain answers.</h2>
       <p>We'll report every year on what came in, where it went, and what happened because of it: riders reached, crews launched, baptisms celebrated and needs met. The goal is not just counting people. It's knowing who needs a next step.</p>
       <p>Questions about giving? Ask us anytime.</p>
-      <p>Giving on behalf of a church? <a href="#partner">See church partnerships</a>.</p>
+      <p>Giving on behalf of a church? <a href="/church-partners/sunday-99/">See church partnerships</a>.</p>
     </div>
   </section>
 </div>
@@ -628,6 +490,19 @@ img{max-width:100%}
             </div>
           </fieldset>
           <div class="field"><label for="p-msg">Anything else we should know?</label><textarea id="p-msg" name="p-msg"></textarea></div>
+          <div class="field"><label for="p-hear">How did you hear about us?</label>
+            <select id="p-hear" name="hear_about">
+              <option value="">Optional</option>
+              <option>Google Search</option>
+              <option>ChatGPT / AI assistant</option>
+              <option>Another rider</option>
+              <option>A local church</option>
+              <option>A bike night or event</option>
+              <option>YouTube</option>
+              <option>Reddit</option>
+              <option>Other</option>
+            </select>
+          </div>
           <p class="err" id="p-err" hidden></p>
           <button class="btn red" type="submit">Start the conversation</button>
         </form>
@@ -646,15 +521,27 @@ img{max-width:100%}
 <footer>
   <div class="wrap">
     <p class="tagline">Reach the next rider.</p>
-    <p>The Filling Station · A home church network · Connect · Protect · Grow</p>
+    <p>The Filling Station — Motorcycle Home Church Network (Canton, PA) · Connect · Protect · Grow</p>
+    <p>The Filling Station is a motorcycle home church network in Canton, Pennsylvania. It is not affiliated with The Filling Station UK network or other organizations sharing the name.</p>
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="/">Home</a>
+      <a href="/about/">About</a>
+      <a href="/crews/canton-pa/">Canton Road Crew</a>
+      <a href="/lead-a-road-crew/">Lead a Road Crew</a>
+      <a href="/church-partners/sunday-99/">Sunday 99</a>
+      <a href="/faq/">FAQ</a>
+      <a href="/compare/home-church-vs-motorcycle-club/">Compare</a>
+      <a href="/give/">Give</a>
+      <a href="/road-crew-field-guide.pdf">Road Crew Leader Field Guide (PDF)</a>
+    </nav>
     <p>Nonprofit status and tax-deductibility details to be added.</p>
   </div>
 </footer>
 
+<script src="/forms.js"></script>
+<script src="/give.js"></script>
 <script>
 (function(){
-  var STATES=["AL","AK","AZ","AR","CA","CO","CT","DE","FL","GA","HI","ID","IL","IN","IA","KS","KY","LA","ME","MD","MA","MI","MN","MS","MO","MT","NE","NV","NH","NJ","NM","NY","NC","ND","OH","OK","OR","PA","RI","SC","SD","TN","TX","UT","VT","VA","WA","WV","WI","WY"];
-
   // Giving allocation — approved by leadership
   var ALLOC=[
     {p:"35%",t:"Outreach and first encounters",d:"Bike nights, rallies, welcome teams, coffee, food and follow-up so first-time riders feel seen and come back."},
@@ -667,7 +554,7 @@ img{max-width:100%}
     el.innerHTML=ALLOC.map(function(a){return '<div class="alloc-row"><span class="pct">'+a.p+'</span><b>'+a.t+'</b><small>'+a.d+'</small></div>';}).join("");
   });
 
-  // Crew listings
+  // Crew listings. Keep this object in sync with the static cards in #where-we-meet and #crew-list.
   var CREWS=[
     {n:"Canton Road Crew",t:"Ride Crew",c:"Canton",s:"PA",w:"Third Saturday of every month, 10:00 AM",m:"Contact for info",o:true}
   ];
@@ -694,171 +581,7 @@ img{max-width:100%}
   }});
   renderCrews();
 
-  // ===== SETTINGS: online giving (Stripe Checkout via a Netlify Function) =====
-  var GIVE_ENDPOINT="/.netlify/functions/create-checkout-session";
-  var GIVE_MIN=1, GIVE_MAX=10000; // dollars; the server enforces its own limits too
-  // Sends a form to Netlify Forms
-  function sendForm(f,errEl,done){
-    var btn=f.querySelector('button[type="submit"]'); var t=btn.textContent; btn.disabled=true; btn.textContent="Sending…";
-    fetch("/",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams(new FormData(f)).toString()})
-      .then(function(r){if(!r.ok)throw new Error(r.status);done();})
-      .catch(function(){errEl.textContent="Your form didn't go through. Check your connection and try again.";errEl.hidden=false;})
-      .then(function(){btn.disabled=false;btn.textContent=t;});
-  }
-
-  // Intake form
-  var iState=document.getElementById("i-state");
-  STATES.forEach(function(s){var o=document.createElement("option");o.textContent=s;iState.appendChild(o);});
-  var form=document.getElementById("intake"), err=document.getElementById("i-err");
-  form.addEventListener("submit",function(e){
-    e.preventDefault();
-    var need=[["i-first","first name"],["i-last","last name"],["i-email","email"],["i-city","city"],["i-state","state"],["i-why","who you hope to reach"]];
-    var missing=need.filter(function(n){return !document.getElementById(n[0]).value.trim()}).map(function(n){return n[1]});
-    var email=document.getElementById("i-email").value.trim();
-    if(missing.length){err.textContent="Please add your "+missing.join(", ")+".";err.hidden=false;return;}
-    if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){err.textContent="That email doesn't look right. Check it and try again.";err.hidden=false;return;}
-    if(!document.getElementById("i-agree").checked){err.textContent="Please check the box confirming the leader standards.";err.hidden=false;return;}
-    err.hidden=true;
-    document.getElementById("ok-title").textContent="Thanks for raising your hand, "+document.getElementById("i-first").value.trim()+".";
-    document.getElementById("ok-email").textContent=email;
-    sendForm(form,err,function(){form.hidden=true; document.getElementById("intake-ok").hidden=false;});
-  });
-  document.getElementById("ok-reset").onclick=function(){form.reset();form.hidden=false;document.getElementById("intake-ok").hidden=true;};
-
-  // Church partner form
-  var pState=document.getElementById("p-state");
-  STATES.forEach(function(s){var o=document.createElement("option");o.textContent=s;pState.appendChild(o);});
-  var pForm=document.getElementById("partner-form"), pErr=document.getElementById("p-err");
-  pForm.addEventListener("submit",function(e){
-    e.preventDefault();
-    var need=[["p-church","church name"],["p-name","name"],["p-email","email"],["p-city","city"],["p-state","state"]];
-    var missing=need.filter(function(n){return !document.getElementById(n[0]).value.trim()}).map(function(n){return n[1]});
-    var em=document.getElementById("p-email").value.trim();
-    if(missing.length){pErr.textContent="Please add your "+missing.join(", ")+".";pErr.hidden=false;return;}
-    if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){pErr.textContent="That email doesn't look right. Check it and try again.";pErr.hidden=false;return;}
-    pErr.hidden=true;
-    document.getElementById("p-ok-title").textContent="Thank you, "+document.getElementById("p-church").value.trim()+".";
-    document.getElementById("p-ok-email").textContent=em;
-    sendForm(pForm,pErr,function(){pForm.hidden=true; document.getElementById("partner-ok").hidden=false;});
-  });
-  document.getElementById("p-ok-reset").onclick=function(){pForm.reset();pForm.hidden=false;document.getElementById("partner-ok").hidden=true;};
-
-  // Giving
-  var amt=50, freq="once", busy=false, donationView="";
-  var IMPACT=[[500,"Covers a month of help for a rider in crisis."],[250,"Launches a new Road Crew with training and materials."],[100,"Equips a new Road Crew leader with the Field Guide and training."],[25,"Welcomes a new rider at a bike night, with follow-up."],[0,"Every gallon counts. Thank you."]];
-  var AMOUNT_RE=/^\d+(?:\.\d{0,2})?$/;
-  function fmt(n){return "$"+n.toFixed(2).replace(/\B(?=(\d{3})+(?!\d))/g,",");}
-  function parseAmount(raw){
-    var s=String(raw||"").trim().replace(/^\$/,"").replace(/,/g,"");
-    if(s==="") return {amt:0, bad:false};
-    if(!AMOUNT_RE.test(s)) return {amt:0, bad:true};
-    var n=parseFloat(s);
-    return {amt:isNaN(n)?0:n, bad:false};
-  }
-  function updateGive(){
-    var label=fmt(amt)+(freq==="monthly"?" / mo":"");
-    document.getElementById("g-readout").textContent=label;
-    if(!busy) document.getElementById("g-go").textContent=amt>0?"Give "+label:"Enter an amount";
-    var line=IMPACT.find(function(r){return amt>=r[0]});
-    document.getElementById("g-impact").textContent=amt>0?line[1]+(freq==="monthly"?" Every month.":""):"";
-    var m=freq==="monthly";
-    document.getElementById("g-consent-wrap").hidden=!m;
-    if(!m)document.getElementById("g-consent").checked=false;
-    document.getElementById("g-consent-amt").textContent=fmt(amt);
-  }
-  document.querySelectorAll("[data-amt]").forEach(function(b){b.onclick=function(){
-    if(busy)return;
-    document.querySelectorAll("[data-amt]").forEach(function(x){x.setAttribute("aria-pressed","false")});
-    b.setAttribute("aria-pressed","true");
-    var other=b.dataset.amt==="other";
-    document.getElementById("g-other-wrap").hidden=!other;
-    if(other){amt=parseAmount(document.getElementById("g-other").value).amt;document.getElementById("g-other").focus();}
-    else amt=+b.dataset.amt;
-    clearInvalid();
-    updateGive();
-  }});
-  document.getElementById("g-other").oninput=function(){amt=parseAmount(this.value).amt;clearInvalid();updateGive();};
-  document.querySelectorAll("[data-freq]").forEach(function(b){b.onclick=function(){
-    if(busy)return;
-    document.querySelectorAll("[data-freq]").forEach(function(x){x.setAttribute("aria-pressed","false")});
-    b.setAttribute("aria-pressed","true");freq=b.dataset.freq;clearInvalid();updateGive();
-  }});
-  var gGo=document.getElementById("g-go"), gErr=document.getElementById("g-err"), gErrText=document.getElementById("g-err-text"), gOther=document.getElementById("g-other"), gConsent=document.getElementById("g-consent"), gResult=document.getElementById("g-result"), attempt=null, attemptSig="";
-  // One idempotency key per distinct gift attempt; retrying the same gift reuses it.
-  function attemptFor(sig){if(sig!==attemptSig||!attempt){attemptSig=sig;attempt=(window.crypto&&crypto.randomUUID)?crypto.randomUUID():null;}return attempt;}
-  function clearInvalid(){
-    gOther.removeAttribute("aria-invalid");
-    gOther.setAttribute("aria-describedby","g-limits");
-    gConsent.removeAttribute("aria-invalid");
-    gConsent.removeAttribute("aria-describedby");
-    gGo.removeAttribute("aria-invalid");
-    gGo.removeAttribute("aria-describedby");
-    gErrText.textContent="";
-    gErr.classList.remove("has-msg");
-  }
-  function giveErr(msg, field){
-    gErrText.textContent=msg||"";
-    gErr.classList.toggle("has-msg", !!msg);
-    if(!msg){clearInvalid();return;}
-    if(!field)return;
-    field.setAttribute("aria-invalid","true");
-    field.setAttribute("aria-describedby","g-err");
-  }
-  function setBusy(on){
-    busy=on;
-    gGo.disabled=on;
-    gGo.setAttribute("aria-busy",on?"true":"false");
-    document.querySelectorAll("[data-amt],[data-freq]").forEach(function(el){el.disabled=on;});
-    gOther.disabled=on;
-    gConsent.disabled=on;
-    if(on) gGo.textContent="Opening secure checkout…";
-    else updateGive();
-  }
-  gConsent.onchange=function(){clearInvalid();};
-  gGo.onclick=function(){
-    if(busy)return;
-    clearInvalid();
-    var otherOn=!document.getElementById("g-other-wrap").hidden;
-    if(otherOn){
-      var parsed=parseAmount(gOther.value);
-      if(parsed.bad){giveErr("Please enter dollars and cents only, like 25 or 25.50.", gOther);gOther.focus();return;}
-      amt=parsed.amt;
-      updateGive();
-    }
-    if(!(amt>0)){giveErr("Enter an amount to give.", otherOn?gOther:gGo);if(otherOn)gOther.focus();else gGo.focus();return;}
-    if(amt<GIVE_MIN||amt>GIVE_MAX){giveErr("Please enter an amount from "+fmt(GIVE_MIN)+" to "+fmt(GIVE_MAX)+".", otherOn?gOther:gGo);if(otherOn)gOther.focus();return;}
-    var cents=Math.round(amt*100);
-    if(Math.abs(amt*100-cents)>1e-6){giveErr("Please enter dollars and cents only, like 25 or 25.50.", gOther);gOther.focus();return;}
-    if(freq==="monthly"&&!gConsent.checked){giveErr("Please check the box to confirm your monthly gift.", gConsent);gConsent.focus();return;}
-    var payload={amount_cents:cents,frequency:freq==="monthly"?"monthly":"one_time",currency:"usd"};
-    if(freq==="monthly")payload.monthly_consent=true;
-    var key=attemptFor(payload.frequency+":"+cents);
-    if(key)payload.idempotency_key=key;
-    setBusy(true);
-    fetch(GIVE_ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(payload)})
-      .then(function(r){return r.json().catch(function(){return {};}).then(function(d){return {ok:r.ok,d:d};});})
-      .then(function(res){
-        if(res.ok&&res.d&&typeof res.d.url==="string"&&res.d.url.indexOf("https://checkout.stripe.com/")===0){window.location.assign(res.d.url);return;}
-        setBusy(false);giveErr((res.d&&res.d.error)||"Something went wrong starting your gift. Please try again.", gGo);gGo.focus();
-      })
-      .catch(function(){setBusy(false);giveErr("We couldn't reach our giving page. Check your connection and try again.", gGo);gGo.focus();});
-  };
-  // Coming back from Checkout with the browser's Back button restores this page from cache.
-  addEventListener("pageshow",function(e){if(e.persisted){attempt=null;if(busy)setBusy(false);}});
-  // Result of a Checkout visit: ?donation=success|cancel (set by the server's success/cancel URLs)
-  (function(){
-    var p; try{p=new URLSearchParams(location.search).get("donation");}catch(_){return;}
-    if(p!=="success"&&p!=="cancel")return;
-    donationView="give";
-    gResult.className="g-result"+(p==="cancel"?" cancel":"");
-    gResult.innerHTML=p==="success"
-      ?"<strong>Thank you for giving</strong>Your gift was submitted. You'll get an email confirmation from Stripe, our payment processor."
-      :"<strong>Gift cancelled</strong>You weren't charged. You can choose an amount and try again anytime.";
-    gResult.hidden=false;
-    try{history.replaceState(null,"",location.pathname+"#give");}catch(_){}
-    setTimeout(function(){gResult.focus();},50);
-  })();
-  updateGive();
+  var donationView = window.__donationView || "";
 
   // Home: scroll reveals + parallax
   var calm=matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -898,7 +621,9 @@ img{max-width:100%}
   function show(v){
     if(VIEWS.indexOf(v)<0)v="home";
     VIEWS.forEach(function(x){document.getElementById("v-"+x).hidden=x!==v});
-    document.querySelectorAll("nav.main a").forEach(function(a){a.dataset.view===(v==="types"?"crews":v)?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current")});
+    document.querySelectorAll("nav.main a[data-view]").forEach(function(a){a.dataset.view===(v==="types"?"crews":v)?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current")});
+    var homeLink=document.querySelector('nav.main a[href="/"]');
+    if(homeLink){if(v==="home")homeLink.setAttribute("aria-current","page");else homeLink.removeAttribute("aria-current");}
     window.scrollTo(0,0);
     var cur=document.getElementById("v-"+v);
     if(window.__initReveal)window.__initReveal(cur);

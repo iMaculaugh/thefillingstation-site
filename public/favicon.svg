@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="The Filling Station">
+  <defs>
+    <clipPath id="badge"><rect width="32" height="32" rx="5"/></clipPath>
+  </defs>
+  <g clip-path="url(#badge)">
+    <rect width="32" height="32" fill="#1d2a31"/>
+    <rect width="32" height="7" fill="#b8322a"/>
+    <text x="16" y="24.5" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="14" fill="#e9b72f">FS</text>
+  </g>
+</svg>
